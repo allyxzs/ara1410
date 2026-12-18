@@ -1,0 +1,8 @@
+{
+  "station": "ISS-like station",
+  "altitudeKm": 420,
+  "inclinationDeg": 51.6,
+  "observerLat": -23.55,
+  "epochIso": "2026-12-18T23:40:00Z",
+  "days": 3
+}
